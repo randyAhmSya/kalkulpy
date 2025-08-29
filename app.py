@@ -24,7 +24,7 @@ if menu == "Perhitungan Kalkulator Sederhana":
                 result = num1 / num2
             else:
                 result = "Error: Pembagian dengan nol!"
-        st.success(f"Hasil: {result}")
+        st.success(f"Hasil: {result:.2f}")
 
 elif menu == "Perhitungan Konversi Suhu":
     st.header("Konversi Suhu")
